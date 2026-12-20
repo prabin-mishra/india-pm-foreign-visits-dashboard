@@ -1,36 +1,27 @@
 {
-  "generated": "2026-12-19T08:59:34Z",
+  "generated": "2026-12-20T09:09:52Z",
   "status": "reported",
   "reported": {
     "countries": [
-      "Canada",
       "Belgium"
     ],
     "primary": "Belgium",
-    "asOf": "2026-12-18",
-    "sourceCount": 24
+    "asOf": "2026-12-17",
+    "sourceCount": 13
   },
   "trip": {
-    "label": "Canada & Belgium",
+    "label": "Belgium",
     "start": null,
     "end": null,
     "countries": [
-      "Canada",
       "Belgium"
     ]
   },
   "window": {
-    "from": "2026-12-12",
-    "to": "2026-12-22"
+    "from": "2026-12-11",
+    "to": "2026-12-21"
   },
   "articles": [
-    {
-      "title": "PM returns from 4-nation tour; says U.S., EU, Canada trade deals will ‘open up numerous opportunities’",
-      "source": "The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWlp3V1Bsc2F6M0hpQzNMUzg2TElxcXRDMUwyY05FM0otc1dPcmtLRi1BdEdKLTZndERnRG9DbVBNMjJ4VVN5cDVPZ0lxaWFsMklXTUNxaW9Sb1pIQmZNMHVLbTNfVlYzVF9IWVptblNKYXNweTl4eGJ0RVBwSkVOMlhKQko2SF9CMTFfWkp5Q1JqRGEtQW1aa1B1dGlGZlFwX1daaDNhb3JYOXJpc1FmZm1IclI0VDhPc2lqQnNwU25HclVlb25UYnJNUTdpNlU3RW5QUi00TmtaaHNYYk5rc3h2RElMRzQ1NlHSAfABQVVfeXFMUGhhR0tJNDBwSUNEdUZYc3Etd0RoWEF4TkhiWi1UUGhpWERfcDMyZ1RpNk1LZVFDRFpOTUwxSzlIWUNXdWNlT3ZSTHJCV0wybkUtbDRNQ19VakZ4NUtRNGpKN2xIYnp1Z2VtVlp1dm01b3lLVEhybE5rOVQ0V1NvbkNuYkV1OXpjMHEwRFA0LTJCa0FhV1JLc212TVZUbmZlZExaRTNTMklzWTdFalF0c0FPMGVwSGY4UFBOWTktWk5TQ0F6TFRMUFk2MHZ5dWhFMUx0UlhWRzJtRHgxWml2THgyb1d0dnM0eTVxd3NnUFFk?oc=5",
-      "date": "2026-12-18",
-      "dateSource": "rss"
-    },
     {
       "title": "PM Modi concludes four-nation tour with \"historic\" Belgium visit; India signs trade deals with EU, Canada, US",
       "source": "ANI News",
@@ -43,21 +34,7 @@
       "source": "News On AIR",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVczYzRrYmdqUHl6T0ZKUHdwZmViYW80WG5Pay1SeU91Z1RMb2hPZlRNSkNNUm8tZ3E5ZUQxQzdvUTRpODNWUnl3dlNXeTUtaEZfN1JsZkJjYk9KeXJrOGJTRWg3ay1xbHBaUWhnSkxKdUNrbDJVRGlId085Sy1lNnFBVUNBWjN3VjVJWUFnb05PaEpVODNzTktKRmtlaXpmRl96WlJrOXFyZ2s2alF1emg5YXUwT29QUUJXZzh1cGk1QlV3?oc=5",
       "date": "2026-12-17",
-      "dateSource": "rss"
-    },
-    {
-      "title": "Over 20 agreements signed during PM Modi's Canada visit reflect growing trust between two nations: Report",
-      "source": "MorungExpress",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMW1IQldYRy1xQXNFWUdiR0dtSVlyVFc2aUgxRW9NZTVQSlhTMERzYVduQk1EeFEzdUg1Q0syZ2MyQzlzMlNVRnFjZnktMG9sdjg5TTE3ZmgydF94LVRySDR2bGpaLWZMd0FTaElGVS05T256UkVrN2JyNTdFUFpkb09KYzVtNk8zMDZIZ0ZXZGpBUm8tSzFhTTR1b3BKNTd3Z2s2dl82Yk1MV1docjBGYlVDNkhObWltWjhnNnNwWXFhZ2ZJM0xUTWtSVDBzUQ?oc=5",
-      "date": "2026-12-17",
-      "dateSource": "rss"
-    },
-    {
-      "title": "Fact Check: Old Video Of US President Trump's Convoy Falsely Linked I To PM Modi's Canada Visit",
-      "source": "Vishvas News Fact Check Hindi",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTVZMZnNIMUZWdGJmRUdhWjVhOGNZczFiakJyV2NVRFN1WmFNSzNOWTU0a1FSSU5uQll3VHRObm1xNEFzU2lfbkVYWDJmNVN3d2FWUHpCZUVtNTJnNU12M2VNTUdBbll4QnduSG5hN082Nzd4cGoyUWotSzROTHVsdUhrcTBhMUZxRmY0dWo1QmlPTFVwcVdyYVhxT1pkSTE5Z0tkckRNVTVSVUhna3N3YXhKbWF1SHNHM3F6MjhiNjl3RVpqTTFPYXVWaUVDQmdPc3I4RQ?oc=5",
-      "date": "2026-12-17",
-      "dateSource": "rss"
+      "dateSource": "first-seen"
     },
     {
       "title": "\"Finally delivered, safe and sound\": Chocolate India Gate reaches PM Modi as Belgium fulfils sweet diplomatic promise",
@@ -65,9 +42,37 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQckVyVi1raTBOazgtVW9rYkpjWHVUU1ptUmhZc19MS0NSRU1jaHV5M1ZDMEYzNGxJVnBNNDJiZDNkd1dWWUdkSDgwRjB4NzhuQVVDTTNja3BOemZtZEU1UC1MYUdidWhtZ05vUFNJWExIOTJEMFR4WnJjZU9YUUhFLTc2VE9rWXVjUXZvcFd5Q0Z1OTMwXzJXb2ctUFhtZVAxRktiR1M4N2hXd3RDa1FpN203UUpRZ1U5bW9Tdk5hTEo5MUMyMmo3VEs5dHRJcTVuc3hvbU5RMW1KVDBHOHBaRXBZT1RSUWhqdkw0NDcwaXBsRnpEWHZIeXNCNkhyQQ?oc=5",
       "date": "2026-12-16",
       "dateSource": "rss"
+    },
+    {
+      "title": "PM Modi Belgium Visit Live: PM Modi lands in Belgium ahead of India-EU landmark free trade deal signing",
+      "source": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGhkZGE1MkxWUzFNS2ZOU2F3eFByZ2Nwa1JaRHNkejZ2ck1oNmJaLXRPS0xoZmlHU2ZBZU9yNWlPdXc2elRTMHBlYzlOT3BqT3luRFU0aWtzNGhjUE54amljeV9wcW9UZjVmUHdBNDA3VzNDbzV6ZG1JY2tMV0stOVhndmxxN3ZTeGoxUlN0N2kxLVFLV0dIaHBmS1JWc3pxeU5pVG9lejZNa3Jxc3JfSTVQSnBOdm1jenZmV2x5M3laa05uc2RLNktfQTBfOWJBODczWjJoVnhBR3gwM2VpRWdBdVNid090LVHSAeoBQVVfeXFMTTRoZGRhNTJMVlMxTUtmTlNhd3hQcmdjcGtSWkRzZHo2dnJNaDZiWi10T0tMaGZpR1NmQWVPcjVpT3V3NnpUUzBwZWM5Tk9wak95bkRVNGlrczRoY1BOeGppY3lfcHFvVGY1ZlB3QTQwN1czQ281emRtSWNrTFdLLTlYZ3ZscTd2U3hqMVJTdDdpMS1RS1dHSGhwZktSVnN6cXlOaVRvZXo2TWtycXNyX0k1UEpwTnZtY3p2ZldseTN5WmtObnNkSzZLX0EwXzliQTg3M1oyaFZ4QUd4MDNlaUVnQXVTYndPdC1R?oc=5",
+      "date": "2026-12-16",
+      "dateSource": "rss"
+    },
+    {
+      "title": "Modi lands in Belgium: What India gained at the G20",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmdpVTdnWkhWVUx2NG9VMlp1V01BNV9RLTh5VWQxazVWVDBjdUNSeExITkcweHZXMnZsMjhuWGg2c3A5VnBRUVQyZC1YcllMRzBjMHlOM2tibkhsMW1UUHd0LXJJcU9jbzlxUFVzazgtc3UwU2lVTHBpZVZ0WGJKMlNydUVtSVRiSXdKR2lkdVR4enN5SXZqWFByZlVHVXRLcWfSAbcBQVVfeXFMTnRmdUJkVTdGZVJoaERmaE55NGlNanV2dDU4WUJzbFlWSmI1OXRoVW9WcGxET1ZidGRtSEkzVlQtdTFiZVFfeWxnb3h0UlNZVEJoZldhdDVIVGlpSkIxTHR0Y0RGOXpGc3dwQk90d3ZWVDB3cVV4TkdoM1BOM0tVbWN6T1VfWmxoS0lJbzRJb1FTOG9KSjJMenoyV3pMVlc5d2MyWm5YR2hXcGJ5ejJ6d2lhb2wtdEpz?oc=5",
+      "date": "2026-12-16",
+      "dateSource": "rss"
+    },
+    {
+      "title": "PM Modi lands in Belgium, welcomed with Indian music and ‘Modi, Modi’ chants | PM Modi will sign the India–European Union FTA | Inshorts",
+      "source": "Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmVhaWlVTFZHNHVBOVdKZm1HMVBNVENkWElHYkFpWGVaS0hGLVBZNUpfcDY3YU9rajFnd3VzZHpsb25Xck5TbXBuMFczZUlyaEJiaWZMS1B5SThDSW1FV1JNa3AzZUhMaFVFVUlyLVg5RmhfZ0hybkc2RjBJZ3NjaE1ZemFUWUM5VFFXUTZJUkRfcUtGZW13TndPV3pIc21rdEcyS25ZWnlZbVlVQTl1em41WXlONV9pc0Nr0gHAAUFVX3lxTE1qeVJ4TVZKdVFkM0xyYS1uLVFDbUkyNGtLdzgzZ1liTEI2c1k0SHNLOFBZX3A5VkkxR04zRHNkelFiZEE0RThnTUFDLUFkYlA1bnFBYnh2dFFqSl91d1Q4dDJ1cEJ3T0M3QlpaV3doQjBxVzlPYlNMYkc3M2xZMk9CVGlYcEJTR1JFQXNLamZmb1NtWV80ZlFoOHFVaDlKOW9tUFd3bHFkNmpsS1N1UXlGY3VjOUZwX2hHY0cwcjdHag?oc=5",
+      "date": "2026-12-16",
+      "dateSource": "rss"
     }
   ],
   "seen": {
+    "a0ffe1ccd5d0": "2026-12-20",
+    "3938cedc4ef8": "2026-12-20",
+    "aea1767ac9dc": "2026-12-20",
+    "d488099a61b9": "2026-12-20",
+    "0158ef62eca9": "2026-12-20",
+    "20cf5a37d1cf": "2026-12-20",
+    "5865c3eaf1f4": "2026-12-20",
     "7ff8f4493b76": "2026-12-19",
     "09103c4d50b1": "2026-12-19",
     "a53c5668aaf7": "2026-12-19",
@@ -78,6 +83,9 @@
     "c70ac4eda2e6": "2026-12-19",
     "7bbc6ebe03ce": "2026-12-19",
     "c5452e1397cd": "2026-12-19",
+    "dc20d129a86d": "2026-12-19",
+    "03ce792ad6c6": "2026-12-19",
+    "2bbba5809ec3": "2026-12-19",
     "d8fdaa0b0c1e": "2026-12-18",
     "3ba2206c0c50": "2026-12-18",
     "2ce0cc387045": "2026-12-18",
@@ -130,6 +138,8 @@
     "9ffbd6717e52": "2026-12-18",
     "224fe52221fa": "2026-12-18",
     "d58d55ec4972": "2026-12-18",
+    "21b851cdd561": "2026-12-18",
+    "5af14a41561d": "2026-12-18",
     "a9c3f1b4d7f1": "2026-12-17",
     "403ef631a6c9": "2026-12-17",
     "639e29e838bd": "2026-12-17",
@@ -298,6 +308,10 @@
     "1ebb2b36d66e": "2026-12-16",
     "819906d98cdb": "2026-12-16",
     "074995781f76": "2026-12-16",
+    "e6b580e0bd5d": "2026-12-16",
+    "a58c1bffccc3": "2026-12-16",
+    "a6d63e0148c6": "2026-12-16",
+    "3eebd0922d9e": "2026-12-16",
     "a201c0e314ba": "2026-12-15",
     "88f938c153ae": "2026-12-15",
     "84b67e5c6ac3": "2026-12-15",
@@ -659,6 +673,7 @@
     "d22151596712": "2026-12-13",
     "74c71ddae8f6": "2026-12-13",
     "d2b65d279a95": "2026-12-13",
+    "77d2e58cbf89": "2026-12-13",
     "168bed4662d1": "2026-12-12",
     "aa9d00086009": "2026-12-12",
     "52f76c42c159": "2026-12-12",
@@ -813,6 +828,8 @@
     "ddfdaa56f8c6": "2026-12-12",
     "035bcc36578d": "2026-12-12",
     "f143de41c09a": "2026-12-12",
+    "8737a3889e5f": "2026-12-12",
+    "ae7383c0af10": "2026-12-12",
     "882057f87e5e": "2026-12-11",
     "a9f2b2fea566": "2026-12-11",
     "fc792ea78620": "2026-12-11",
@@ -848,25 +865,6 @@
     "9070f93a5acd": "2026-12-11",
     "b01afe78ce1d": "2026-12-11",
     "ba5cbad79ebe": "2026-12-11",
-    "a711f5f4b7f0": "2026-12-11",
-    "25740609205c": "2026-12-11",
-    "d2d0adaece71": "2026-12-11",
-    "d9723fd2e2e1": "2026-12-11",
-    "fc8af48ca264": "2026-12-11",
-    "c863911de55c": "2026-12-11",
-    "e152b1dda4f6": "2026-12-11",
-    "21071adbbd5a": "2026-12-11",
-    "8b3d7d51a936": "2026-12-11",
-    "3c49f7229db1": "2026-12-11",
-    "848ba66c1951": "2026-12-11",
-    "f9b7c99f562f": "2026-12-11",
-    "9a76124c66ea": "2026-12-11",
-    "483fc05b6eeb": "2026-12-11",
-    "f7f62e49b66a": "2026-12-11",
-    "76c3873f16c7": "2026-12-11",
-    "67cc4abb23ab": "2026-12-11",
-    "574e01af1efb": "2026-12-11",
-    "7bdb55e52216": "2026-12-11",
-    "37929ad27672": "2026-12-11"
+    "a711f5f4b7f0": "2026-12-11"
   }
 }
