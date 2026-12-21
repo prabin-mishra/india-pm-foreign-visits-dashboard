@@ -1,70 +1,23 @@
 {
-  "generated": "2026-12-20T09:09:52Z",
-  "status": "reported",
-  "reported": {
-    "countries": [
-      "Belgium"
-    ],
-    "primary": "Belgium",
-    "asOf": "2026-12-17",
-    "sourceCount": 13
-  },
+  "generated": "2026-12-21T10:18:29Z",
+  "status": "recent",
+  "reported": null,
   "trip": {
-    "label": "Belgium",
-    "start": null,
-    "end": null,
+    "label": "Czech Republic, Canada, The United States of America & Belgium",
+    "start": "2026-12-10",
+    "end": "2026-12-17",
     "countries": [
+      "Czech Republic",
+      "Canada",
+      "The United States of America",
       "Belgium"
     ]
   },
   "window": {
-    "from": "2026-12-11",
+    "from": "2026-12-07",
     "to": "2026-12-21"
   },
-  "articles": [
-    {
-      "title": "PM Modi concludes four-nation tour with \"historic\" Belgium visit; India signs trade deals with EU, Canada, US",
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc1hQcXo1TFJheTdvek1xaU4xMm5ZLUhhT3ZNd3hmVEk5UERwODlieFlKM1VyRWtYU3g2RHZPYXNpWVNFREUtWDN0V1ZwbFM1UjRvNFZUUThPWDJMZ0tSMF9rZlBnenN4cThjVWpaZ2pkX1dFWnZOVU04X19xOEZZNlVQUVhHX3Vaa1FLblNMQjBKbGRNVzZEVlRJX2lScXVDdlRSbTZDOGdsZzZYSkRPc290ay1abVJxdUpaWHBTV3VUckJnRVFSQVdpZ3N6bk1TWmRsOWtVaGZEMFZyWnl3SEZoUk9nVkZzODg5el9Cdw?oc=5",
-      "date": "2026-12-17",
-      "dateSource": "rss"
-    },
-    {
-      "title": "PM Modi meets Ukrainian President Zelensky, King Philippe of Belgium on final day of four-nation tour",
-      "source": "News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVczYzRrYmdqUHl6T0ZKUHdwZmViYW80WG5Pay1SeU91Z1RMb2hPZlRNSkNNUm8tZ3E5ZUQxQzdvUTRpODNWUnl3dlNXeTUtaEZfN1JsZkJjYk9KeXJrOGJTRWg3ay1xbHBaUWhnSkxKdUNrbDJVRGlId085Sy1lNnFBVUNBWjN3VjVJWUFnb05PaEpVODNzTktKRmtlaXpmRl96WlJrOXFyZ2s2alF1emg5YXUwT29QUUJXZzh1cGk1QlV3?oc=5",
-      "date": "2026-12-17",
-      "dateSource": "first-seen"
-    },
-    {
-      "title": "\"Finally delivered, safe and sound\": Chocolate India Gate reaches PM Modi as Belgium fulfils sweet diplomatic promise",
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQckVyVi1raTBOazgtVW9rYkpjWHVUU1ptUmhZc19MS0NSRU1jaHV5M1ZDMEYzNGxJVnBNNDJiZDNkd1dWWUdkSDgwRjB4NzhuQVVDTTNja3BOemZtZEU1UC1MYUdidWhtZ05vUFNJWExIOTJEMFR4WnJjZU9YUUhFLTc2VE9rWXVjUXZvcFd5Q0Z1OTMwXzJXb2ctUFhtZVAxRktiR1M4N2hXd3RDa1FpN203UUpRZ1U5bW9Tdk5hTEo5MUMyMmo3VEs5dHRJcTVuc3hvbU5RMW1KVDBHOHBaRXBZT1RSUWhqdkw0NDcwaXBsRnpEWHZIeXNCNkhyQQ?oc=5",
-      "date": "2026-12-16",
-      "dateSource": "rss"
-    },
-    {
-      "title": "PM Modi Belgium Visit Live: PM Modi lands in Belgium ahead of India-EU landmark free trade deal signing",
-      "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGhkZGE1MkxWUzFNS2ZOU2F3eFByZ2Nwa1JaRHNkejZ2ck1oNmJaLXRPS0xoZmlHU2ZBZU9yNWlPdXc2elRTMHBlYzlOT3BqT3luRFU0aWtzNGhjUE54amljeV9wcW9UZjVmUHdBNDA3VzNDbzV6ZG1JY2tMV0stOVhndmxxN3ZTeGoxUlN0N2kxLVFLV0dIaHBmS1JWc3pxeU5pVG9lejZNa3Jxc3JfSTVQSnBOdm1jenZmV2x5M3laa05uc2RLNktfQTBfOWJBODczWjJoVnhBR3gwM2VpRWdBdVNid090LVHSAeoBQVVfeXFMTTRoZGRhNTJMVlMxTUtmTlNhd3hQcmdjcGtSWkRzZHo2dnJNaDZiWi10T0tMaGZpR1NmQWVPcjVpT3V3NnpUUzBwZWM5Tk9wak95bkRVNGlrczRoY1BOeGppY3lfcHFvVGY1ZlB3QTQwN1czQ281emRtSWNrTFdLLTlYZ3ZscTd2U3hqMVJTdDdpMS1RS1dHSGhwZktSVnN6cXlOaVRvZXo2TWtycXNyX0k1UEpwTnZtY3p2ZldseTN5WmtObnNkSzZLX0EwXzliQTg3M1oyaFZ4QUd4MDNlaUVnQXVTYndPdC1R?oc=5",
-      "date": "2026-12-16",
-      "dateSource": "rss"
-    },
-    {
-      "title": "Modi lands in Belgium: What India gained at the G20",
-      "source": "Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmdpVTdnWkhWVUx2NG9VMlp1V01BNV9RLTh5VWQxazVWVDBjdUNSeExITkcweHZXMnZsMjhuWGg2c3A5VnBRUVQyZC1YcllMRzBjMHlOM2tibkhsMW1UUHd0LXJJcU9jbzlxUFVzazgtc3UwU2lVTHBpZVZ0WGJKMlNydUVtSVRiSXdKR2lkdVR4enN5SXZqWFByZlVHVXRLcWfSAbcBQVVfeXFMTnRmdUJkVTdGZVJoaERmaE55NGlNanV2dDU4WUJzbFlWSmI1OXRoVW9WcGxET1ZidGRtSEkzVlQtdTFiZVFfeWxnb3h0UlNZVEJoZldhdDVIVGlpSkIxTHR0Y0RGOXpGc3dwQk90d3ZWVDB3cVV4TkdoM1BOM0tVbWN6T1VfWmxoS0lJbzRJb1FTOG9KSjJMenoyV3pMVlc5d2MyWm5YR2hXcGJ5ejJ6d2lhb2wtdEpz?oc=5",
-      "date": "2026-12-16",
-      "dateSource": "rss"
-    },
-    {
-      "title": "PM Modi lands in Belgium, welcomed with Indian music and ‘Modi, Modi’ chants | PM Modi will sign the India–European Union FTA | Inshorts",
-      "source": "Inshorts",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmVhaWlVTFZHNHVBOVdKZm1HMVBNVENkWElHYkFpWGVaS0hGLVBZNUpfcDY3YU9rajFnd3VzZHpsb25Xck5TbXBuMFczZUlyaEJiaWZMS1B5SThDSW1FV1JNa3AzZUhMaFVFVUlyLVg5RmhfZ0hybkc2RjBJZ3NjaE1ZemFUWUM5VFFXUTZJUkRfcUtGZW13TndPV3pIc21rdEcyS25ZWnlZbVlVQTl1em41WXlONV9pc0Nr0gHAAUFVX3lxTE1qeVJ4TVZKdVFkM0xyYS1uLVFDbUkyNGtLdzgzZ1liTEI2c1k0SHNLOFBZX3A5VkkxR04zRHNkelFiZEE0RThnTUFDLUFkYlA1bnFBYnh2dFFqSl91d1Q4dDJ1cEJ3T0M3QlpaV3doQjBxVzlPYlNMYkc3M2xZMk9CVGlYcEJTR1JFQXNLamZmb1NtWV80ZlFoOHFVaDlKOW9tUFd3bHFkNmpsS1N1UXlGY3VjOUZwX2hHY0cwcjdHag?oc=5",
-      "date": "2026-12-16",
-      "dateSource": "rss"
-    }
-  ],
+  "articles": [],
   "seen": {
     "a0ffe1ccd5d0": "2026-12-20",
     "3938cedc4ef8": "2026-12-20",

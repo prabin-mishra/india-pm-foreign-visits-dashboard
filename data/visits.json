@@ -1,11 +1,17 @@
 {
   "meta": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "source": "PM India registry (auto-refreshed daily via GitHub Actions)",
     "source_url": "https://www.pmindia.gov.in/en/details-of-foreigndomestic-visits/",
-    "count": 46
+    "count": 47
   },
   "trips": [
+    {
+      "label": "Czech Republic, Canada, The United States of America & Belgium",
+      "start": "2026-12-10",
+      "end": "2026-12-17",
+      "pm": "Narendra Modi"
+    },
     {
       "label": "Philippines",
       "start": "2026-11-16",
