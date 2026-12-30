@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T10:39:17Z",
+  "generated": "2026-12-30T10:28:06Z",
   "status": "recent",
   "reported": null,
   "trip": {
@@ -18,13 +18,6 @@
     "to": "2026-12-21"
   },
   "articles": [
-    {
-      "title": "PM Modi’s Canada visit culmination of patient work done to rebuild relationship: EAM Jaishankar",
-      "source": "tennews.in",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHlnaGRfQUJmSE1kNmtkVFhTeTJlektqeTdFZ1JrVWhxelVseTdfZFFaMTVVVnNkXy1TZlpKZ04xejJDcUM0NExDd3RDeXpUMXlGcDRoTUlmYkRwc2FTUVhqMWJhQmgyTjJwYnU4VEVEalRrSTdtWl9ubEc4YlNJQkNlaURjSDFUUk90Mml6YUt2MktCV1RtX3c1TzdaeU92ZkdrVnRpY3ViZWJxT01jUmt2MA?oc=5",
-      "date": "2026-12-21",
-      "dateSource": "rss"
-    },
     {
       "title": "Fact Check: Old Video Of US President Trump's Convoy Falsely Linked I To PM Modi's Canada Visit",
       "source": "Vishvas News Fact Check Hindi",
@@ -47,6 +40,13 @@
       "dateSource": "rss"
     },
     {
+      "title": "PM Modi arrives in Toronto, begins first leg of ‘special’ Canada visit",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3pPS0ZyLWdJRWQ2TEhVblNPT3Rma1VSZWlnMVZRRXZobXJaYnk2NlIwMmR1YnpVb1lxbENOczdBZE41b2thNDZwMlBhVzJqWTRwMGJxQmlWbUVnTDVsQlBwcGxyeHNWNVNNY3Q2d1VuWUprV08xcG1LZ252WS1oa19HdHJ3SXY2dkRHSjBWOWVSWlA0YmRBRw?oc=5",
+      "date": "2026-12-12",
+      "dateSource": "rss"
+    },
+    {
       "title": "PM Modi leaves for Canada after concluding his visit to Czech Republic",
       "source": "News On AIR",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSmJHRTUta2xMTXJRaXdpcXFXSUd0WXJrZV9nV0hHVnVhYkMwcE9CbmtuaVZ1LWhyLUNUTHhIWnRXcExzRGx5TFZuWWRHNmJUaEdubWhaUGZIOHd3aHlBOXAwQnJRZnZubHZVaXE1aS1Scl9TbUo5ME5TUzBXZHQ3UWtxTVkxeGhpcXRJUnprc1VKMzFpb1RCV2VaOF92cWoyWWI4RkxCcU5BSWdKNE9JMjhIYnVEdjk3UmwzOWVscU80ZE9fOG1xZy1XMmotMTZZNko2TDBQeVZGQk1nQ3BtbnFtTVk3S3R4VFE3YlVxR2U3VjJLOS1mQ3BTZ1V5QnRRYnMtQ1FoOVhuNExyVzNERkhlaG9VWC1f?oc=5",
@@ -62,12 +62,21 @@
     }
   ],
   "seen": {
+    "42a4f6de42cc": "2026-12-30",
+    "363908e18cf1": "2026-12-30",
+    "fa2b9fff27fb": "2026-12-30",
+    "3a90ef2b9bd1": "2026-12-30",
+    "cdf65533ff87": "2026-12-30",
+    "e8a5657b8d01": "2026-12-30",
     "282f5d96c74b": "2026-12-29",
     "42daca53effc": "2026-12-29",
     "759e83132a7b": "2026-12-29",
     "6e0a256c3d97": "2026-12-29",
     "38ace93b32fc": "2026-12-29",
     "a051d2bc369a": "2026-12-29",
+    "3aa10ef21e95": "2026-12-29",
+    "0dff411abf12": "2026-12-29",
+    "0bb3728c1dd3": "2026-12-29",
     "4514110c1a26": "2026-12-28",
     "8532385b612e": "2026-12-28",
     "dd820c233975": "2026-12-28",
@@ -78,6 +87,7 @@
     "e948d55f4b55": "2026-12-28",
     "2b194e571b64": "2026-12-28",
     "007c40962a56": "2026-12-28",
+    "a4412c11a3eb": "2026-12-28",
     "d37b3b9c6472": "2026-12-27",
     "a346135ea555": "2026-12-27",
     "7a2af1de464f": "2026-12-27",
@@ -86,10 +96,10 @@
     "75d3e7d6767b": "2026-12-27",
     "4614279d0311": "2026-12-27",
     "0f1409c23454": "2026-12-27",
+    "ff9246eafd76": "2026-12-27",
     "99af58cbe101": "2026-12-26",
     "7ecb2ba862ba": "2026-12-26",
     "d1bd13caa5b2": "2026-12-26",
-    "fe05b91e5d69": "2026-12-26",
     "2a1d4486290d": "2026-12-26",
     "1df8b46a2369": "2026-12-26",
     "2ec722432e3b": "2026-12-26",
@@ -120,6 +130,7 @@
     "74da1dcbe878": "2026-12-24",
     "2a7875c8ced9": "2026-12-24",
     "d527f45681eb": "2026-12-24",
+    "7d9b2842e85c": "2026-12-24",
     "b1d3e78e0d38": "2026-12-23",
     "4589029d10f6": "2026-12-23",
     "c4d97d15587b": "2026-12-23",
@@ -508,6 +519,7 @@
     "7b340f275b48": "2026-12-16",
     "e0aee164da4b": "2026-12-16",
     "a5d5076ab62a": "2026-12-16",
+    "0a5dbfa3546a": "2026-12-16",
     "a201c0e314ba": "2026-12-15",
     "88f938c153ae": "2026-12-15",
     "84b67e5c6ac3": "2026-12-15",
@@ -746,6 +758,9 @@
     "a2c625e406c6": "2026-12-14",
     "42112ae3b297": "2026-12-14",
     "13ead7d48b0b": "2026-12-14",
+    "28f2c6b29809": "2026-12-14",
+    "e685ad54162b": "2026-12-14",
+    "574749b99eb2": "2026-12-14",
     "b34df326a94c": "2026-12-13",
     "07ee0cf35bf1": "2026-12-13",
     "861630e1a3fa": "2026-12-13",
@@ -846,21 +861,6 @@
     "c3b15f3cc2d6": "2026-12-13",
     "5b57d253e973": "2026-12-13",
     "cc996ec12d82": "2026-12-13",
-    "592fbf9b2a37": "2026-12-13",
-    "a568334984a8": "2026-12-13",
-    "a5a9a41f4fef": "2026-12-13",
-    "981304b1d60e": "2026-12-13",
-    "b4bc9a9e9a6b": "2026-12-13",
-    "c81fdb1c0f13": "2026-12-13",
-    "138a87182204": "2026-12-13",
-    "5a1a5d0bed34": "2026-12-13",
-    "b68fae148747": "2026-12-13",
-    "0b8aa03b4c51": "2026-12-13",
-    "6e19aa5d001f": "2026-12-13",
-    "a3b2ef0f328d": "2026-12-13",
-    "7ab03c0d33c9": "2026-12-13",
-    "f416e76b5738": "2026-12-13",
-    "63158d42d679": "2026-12-13",
-    "9c8721c5f188": "2026-12-13"
+    "592fbf9b2a37": "2026-12-13"
   }
 }
